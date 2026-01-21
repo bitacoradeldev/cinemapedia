@@ -1,0 +1,19 @@
+meta {
+  name: TMDB
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://api.themoviedb.org/3/movie/550?api_key=9e72b2a541cd605f788189e83f13441f
+  body: none
+  auth: inherit
+}
+
+params:query {
+  api_key: 9e72b2a541cd605f788189e83f13441f
+}
+
+settings {
+  encodeUrl: true
+}
